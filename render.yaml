@@ -1,0 +1,13 @@
+# Render.com backend deployment
+# Deploy: connect repo, Render auto-detects this file
+services:
+  - type: web
+    name: modena-bags-api
+    runtime: node
+    buildCommand: npm install
+    startCommand: node server/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+    # Note: Render free tier has ephemeral disk. SQLite data resets on redeploy.
+    # For persistent data, use Railway or add a PostgreSQL database on Render.

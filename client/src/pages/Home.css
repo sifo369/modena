@@ -1,0 +1,44 @@
+.page-home {
+  padding: 0 2rem 4rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  border-bottom: 1px solid var(--color-champagne);
+  margin-bottom: 3rem;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--color-charcoal);
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--color-terracotta);
+  margin-top: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+.products {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--color-terracotta);
+}
